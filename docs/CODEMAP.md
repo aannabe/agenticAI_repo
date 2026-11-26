@@ -9,7 +9,7 @@ The **Overview** is maintained by hand (keep it short). The **Generated index** 
 | Path | Purpose |
 |---|---|
 | `AGENTS.md` | Universal agent rules (single source of truth for every AI provider) |
-| `.agents/skills/<name>/SKILL.md` | On-demand skills: languages (`cpp`, `python`, `bash`) and tasks |
+| `.agents/skills/<name>/SKILL.md` | On-demand guidance for languages, tasks, and general writing |
 | `include/myproject/`, `src/` | C++ library and executable (`myproject_core`, `myproject`) |
 | `tests/` | C++ tests, run with CTest |
 | `python/`, `python/tests/` | Python helper scripts and their pytest tests |
@@ -31,8 +31,8 @@ Entry points: `src/main.cpp` (C++ executable), `python/example_tool.py` (Python 
 
 | Language | Files | Lines |
 |---|---:|---:|
-| Markdown | 16 | 586 |
-| Python | 3 | 248 |
+| Markdown | 17 | 629 |
+| Python | 4 | 577 |
 | JSON | 3 | 106 |
 | Other | 4 | 70 |
 | C++ | 4 | 69 |
@@ -53,7 +53,7 @@ Entry points: `src/main.cpp` (C++ executable), `python/example_tool.py` (Python 
   CMakePresets.json (36)
   GEMINI.md (4)
   LICENSE (21)
-  README.md (109)
+  README.md (112)
   pyproject.toml (26)
 .agents/skills/bash/
   SKILL.md (53)
@@ -75,6 +75,8 @@ Entry points: `src/main.cpp` (C++ executable), `python/example_tool.py` (Python 
   SKILL.md (22)
 .agents/skills/testing/
   SKILL.md (20)
+.agents/skills/writing/
+  SKILL.md (36)
 .claude/
   settings.json (40)
 .github/
@@ -82,11 +84,12 @@ Entry points: `src/main.cpp` (C++ executable), `python/example_tool.py` (Python 
 .vscode/
   settings.json (30)
 docs/
-  CODEMAP.md (103)
+  CODEMAP.md (107)
 include/myproject/
   greeter.hpp (12)
 python/
   example_tool.py (41)
+  plain_plotter.py (329)
 python/tests/
   test_example_tool.py (17)
 scripts/

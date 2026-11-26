@@ -1,8 +1,9 @@
-# Agentic Coding Template
+# Agentic AI Workspace Template
 
-A starter repository for coding with AI agents (GitHub Copilot in VS Code first; Claude and
-Gemini work too). It ships with agent instructions, on-demand skills, safe command approvals,
-and a small C++ / Python / Bash skeleton you can delete from.
+A starter repository for working with AI agents (GitHub Copilot in VS Code first; Claude and
+Gemini work too). Use it for coding and for drafting documents, presentations, and other writing.
+It ships with agent instructions, on-demand skills, safe command approvals, and a small C++ /
+Python / Bash skeleton you can delete from.
 
 ## Quick start
 
@@ -26,7 +27,7 @@ and a small C++ / Python / Bash skeleton you can delete from.
 AGENTS.md                    universal rules for every agent (single source of truth)
 CLAUDE.md, GEMINI.md         one-line pointers: @AGENTS.md
 .github/copilot-instructions.md   thin pointer for Copilot surfaces
-.agents/skills/<name>/SKILL.md    on-demand skills (languages + tasks)
+.agents/skills/<name>/SKILL.md    on-demand skills (languages, tasks, and writing)
 .claude/skills -> ../.agents/skills   link so Claude Code finds the same skills
 .vscode/settings.json        Copilot terminal approvals (what runs freely vs. asks you)
 .claude/settings.json        Claude Code permissions (same policy)
@@ -43,7 +44,8 @@ python/ pyproject.toml uv.lock   Python skeleton (uv, ruff, pytest)
 - **Skills** hold the detail and load only when relevant, so a C++ project with a Python
   plotting script only pays for the Python guidance when Python is touched. Language skills:
   `cpp`, `python`, `bash`. Task skills: `code-review`, `testing`, `debugging`, `git-workflow`,
-  `security`, `refactoring`, `docs-and-codemap`.
+  `security`, `refactoring`, `docs-and-codemap`. The `writing` skill guides non-code work such
+  as drafting and editing documents and presentations.
 - **Guardrails:** agents may build, lint, test and run read-only git freely. They must ask you
   before `git commit/push`, `gh`, adding dependencies, installs, or deletions. These are set in
   the two settings files; they are real prompts, not just instructions. If VS Code does not
@@ -64,7 +66,8 @@ pointer file for it, like `CLAUDE.md`. Instructions stay in one place.
 
 ## Adding a language or a skill
 
-Create one folder; edit nothing else (AGENTS.md tells agents to discover skills from the folder):
+Create one folder, add the skill to the list in "How it works," and update the overview in
+`docs/CODEMAP.md` if it changes the repository's responsibilities:
 
 ```
 .agents/skills/rust/SKILL.md

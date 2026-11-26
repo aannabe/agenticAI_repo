@@ -1,8 +1,8 @@
 # AGENTS.md — universal instructions for AI coding agents
 
 These rules apply to every agent (GitHub Copilot, Claude, Gemini, ...) and every language.
-This file is loaded into every session, so it is deliberately short. Language- and
-task-specific guidance lives in **skills** (see below). Everything here is an advisory
+This file is loaded into every session, so it is deliberately short. Guidance for languages,
+tasks, and general writing lives in **skills** (see below). Everything here is an advisory
 default: if a rule clearly does not fit the situation, use judgment and say why.
 
 ## Skills: load only what you need
