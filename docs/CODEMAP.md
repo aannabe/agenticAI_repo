@@ -12,7 +12,7 @@ The **Overview** is maintained by hand (keep it short). The **Generated index** 
 | `.agents/skills/<name>/SKILL.md` | On-demand guidance for languages, tasks, and general writing |
 | `include/myproject/`, `src/` | C++ library and executable (`myproject_core`, `myproject`) |
 | `tests/` | C++ tests, run with CTest |
-| `python/`, `python/tests/` | Python helper scripts and their pytest tests |
+| `python/`, `python/tests/` | Python helper scripts, including local PDF extraction, and pytest tests |
 | `scripts/` | Bash scripts and tooling (`codemap.py`) |
 | `docs/` | Documentation, including this map |
 
@@ -31,8 +31,8 @@ Entry points: `src/main.cpp` (C++ executable), `python/example_tool.py` (Python 
 
 | Language | Files | Lines |
 |---|---:|---:|
-| Markdown | 17 | 629 |
-| Python | 4 | 577 |
+| Python | 6 | 802 |
+| Markdown | 18 | 676 |
 | JSON | 3 | 106 |
 | Other | 4 | 70 |
 | C++ | 4 | 69 |
@@ -53,7 +53,7 @@ Entry points: `src/main.cpp` (C++ executable), `python/example_tool.py` (Python 
   CMakePresets.json (36)
   GEMINI.md (4)
   LICENSE (21)
-  README.md (112)
+  README.md (113)
   pyproject.toml (26)
 .agents/skills/bash/
   SKILL.md (53)
@@ -67,6 +67,8 @@ Entry points: `src/main.cpp` (C++ executable), `python/example_tool.py` (Python 
   SKILL.md (18)
 .agents/skills/git-workflow/
   SKILL.md (17)
+.agents/skills/pdf/
+  SKILL.md (32)
 .agents/skills/python/
   SKILL.md (34)
 .agents/skills/refactoring/
@@ -84,14 +86,16 @@ Entry points: `src/main.cpp` (C++ executable), `python/example_tool.py` (Python 
 .vscode/
   settings.json (30)
 docs/
-  CODEMAP.md (107)
+  CODEMAP.md (121)
 include/myproject/
   greeter.hpp (12)
 python/
   example_tool.py (41)
+  pdf_to_markdown.py (103)
   plain_plotter.py (329)
 python/tests/
   test_example_tool.py (17)
+  test_pdf_to_markdown.py (122)
 scripts/
   codemap.py (190)
   example.sh (39)

@@ -45,7 +45,8 @@ python/ pyproject.toml uv.lock   Python skeleton (uv, ruff, pytest)
   plotting script only pays for the Python guidance when Python is touched. Language skills:
   `cpp`, `python`, `bash`. Task skills: `code-review`, `testing`, `debugging`, `git-workflow`,
   `security`, `refactoring`, `docs-and-codemap`. The `writing` skill guides non-code work such
-  as drafting and editing documents and presentations.
+  as drafting and editing documents and presentations. The `pdf` skill extracts digital PDFs
+  locally to Markdown and page images; see [the skill](.agents/skills/pdf/SKILL.md).
 - **Guardrails:** agents may build, lint, test and run read-only git freely. They must ask you
   before `git commit/push`, `gh`, adding dependencies, installs, or deletions. These are set in
   the two settings files; they are real prompts, not just instructions. If VS Code does not
